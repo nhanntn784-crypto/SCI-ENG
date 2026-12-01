@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#170926"/>
+      <stop offset="100%" stop-color="#2e124a"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ec4899" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="820" height="380" fill="url(#bg)"/>
+  <rect width="820" height="380" fill="url(#grid)"/>
+  <!-- Comic Speed Corner Accent -->
+  <polygon points="0,0 180,0 120,380 0,380" fill="#ec4899" fill-opacity="0.08"/>
+  <polygon points="820,0 660,0 715,380 820,380" fill="#4ade80" fill-opacity="0.08"/>
+  <!-- Unique Scientific Hero Illustration -->
+  <g transform="translate(410 192) scale(1.16) translate(-410 -185)">
+  
+      <circle cx="410" cy="185" r="123" fill="none" stroke="#ec4899" stroke-opacity="0.22" stroke-width="3" stroke-dasharray="12,8" transform="rotate(131 410 185)"/>
+      <circle cx="410" cy="185" r="151" fill="none" stroke="#4ade80" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="6,10" transform="rotate(-131 410 185)"/>
+      
+              <rect x="330" y="102" width="160" height="140" rx="10" fill="#0f172acc" stroke="#ec4899" stroke-width="3"/>
+              <line x1="410" y1="102" x2="410" y2="242" stroke="#ec4899" stroke-width="2"/>
+              <line x1="330" y1="172" x2="490" y2="172" stroke="#ec4899" stroke-width="2"/>
+              <circle cx="370" cy="137" r="18" fill="#eab308"/><circle cx="450" cy="137" r="18" fill="#eab308"/>
+              <circle cx="370" cy="207" r="18" fill="#eab308"/><circle cx="450" cy="207" r="18" fill="#22c55e"/>
+              <text x="410" y="270" fill="#fde047" font-size="18" font-weight="900" text-anchor="middle" font-family="monospace">MENDEL F₂ RATIO: 3 YELLOW : 1 GREEN</text>
+  
+  </g>
+</svg>
