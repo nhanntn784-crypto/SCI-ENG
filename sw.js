@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sci-eng-quest-v91-grand-certificate';
+const CACHE_NAME = 'sci-eng-quest-v94-bgm-autoplay-fix';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
