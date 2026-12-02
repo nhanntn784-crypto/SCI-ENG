@@ -1,29 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#150b2e"/>
-      <stop offset="100%" stop-color="#2b1354"/>
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d1f"/>
     </linearGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#c084fc" stroke-opacity="0.12" stroke-width="1"/>
     </pattern>
+    <marker id="arrY" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fde047"/>
+    </marker>
+    <marker id="arrC" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80"/>
+    </marker>
   </defs>
   <rect width="820" height="380" fill="url(#bg)"/>
   <rect width="820" height="380" fill="url(#grid)"/>
-  <!-- Comic Speed Corner Accent -->
-  <polygon points="0,0 180,0 120,380 0,380" fill="#c084fc" fill-opacity="0.08"/>
-  <polygon points="820,0 660,0 715,380 820,380" fill="#22d3ee" fill-opacity="0.08"/>
-  <!-- Unique Scientific Hero Illustration -->
-  <g transform="translate(410 192) scale(1.16) translate(-410 -185)">
+  <polygon points="0,0 180,0 120,380 0,380" fill="#c084fc" fill-opacity="0.07"/>
+  <polygon points="820,0 660,0 715,380 820,380" fill="#22d3ee" fill-opacity="0.07"/>
   
-      <circle cx="392" cy="185" r="109" fill="none" stroke="#c084fc" stroke-opacity="0.22" stroke-width="3" stroke-dasharray="12,8" transform="rotate(138 392 185)"/>
-      <circle cx="392" cy="185" r="137" fill="none" stroke="#22d3ee" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="6,10" transform="rotate(-138 392 185)"/>
-      
-              <rect x="230" y="180" width="360" height="85" fill="#c084fc33"/>
-              <line x1="230" y1="180" x2="590" y2="180" stroke="#7dd3fc" stroke-width="3"/>
-              <line x1="280" y1="255" x2="410" y2="180" stroke="#fb7185" stroke-width="6"/>
-              <line x1="410" y1="180" x2="540" y2="255" stroke="#fde047" stroke-width="7"/>
-              <text x="410" y="125" fill="#fde047" font-size="21" font-weight="900" text-anchor="middle" font-family="monospace">TOTAL INTERNAL REFLECTION (i &gt; θc)</text>
-  
-  </g>
+  <!-- Lower denser medium (Glass n1=1.5) -->
+  <rect x="90" y="175" width="640" height="160" rx="12" fill="#a855f7" fill-opacity="0.16" stroke="#c084fc" stroke-opacity="0.5" stroke-width="2"/>
+  <line x1="90" y1="175" x2="730" y2="175" stroke="#e879f9" stroke-width="3"/>
+  <!-- Normal line NN' -->
+  <line x1="410" y1="62" x2="410" y2="332" stroke="#e2e8f0" stroke-width="2.2" stroke-dasharray="7,6"/>
+  <text x="422" y="76" fill="#cbd5e1" font-size="16" font-weight="800" font-family="sans-serif">N</text>
+  <text x="422" y="326" fill="#cbd5e1" font-size="16" font-weight="800" font-family="sans-serif">N'</text>
+  <text x="115" y="156" fill="#e0f2fe" font-size="16" font-weight="800" font-family="sans-serif">Air (n₂ = 1.0)</text>
+  <text x="115" y="205" fill="#e9d5ff" font-size="16" font-weight="800" font-family="sans-serif">Glass (n₁ = 1.5)</text>
+  <!-- Symmetric Angle Arcs i = i' = 55° -->
+  <path d="M 358 212 A 64 64 0 0 0 410 239" fill="none" stroke="#fb7185" stroke-width="3"/>
+  <text x="366" y="255" fill="#fb7185" font-size="19" font-weight="900" font-family="sans-serif">i</text>
+  <path d="M 410 239 A 64 64 0 0 0 462 212" fill="none" stroke="#fde047" stroke-width="3"/>
+  <text x="444" y="255" fill="#fde047" font-size="19" font-weight="900" font-family="sans-serif">i'</text>
+  <!-- Incident Ray (rising from glass) -->
+  <line x1="210" y1="315" x2="410" y2="175" stroke="#fb7185" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="210" y1="315" x2="320" y2="238" stroke="#fb7185" stroke-width="5.5" marker-end="url(#arrR)"/>
+  <!-- Totally Internally Reflected Ray (exact symmetric reflection) -->
+  <line x1="410" y1="175" x2="610" y2="315" stroke="#fde047" stroke-width="6" stroke-linecap="round"/>
+  <line x1="410" y1="175" x2="520" y2="252" stroke="#fde047" stroke-width="6" marker-end="url(#arrY)"/>
+  <circle cx="410" cy="175" r="7" fill="#fde047"/>
+  <!-- Formula & Condition -->
+  <text x="410" y="102" fill="#fde047" font-size="22" font-weight="900" text-anchor="middle" font-family="monospace">n₁ &gt; n₂  &amp;  i &gt; θc (41.8°)</text>
+  <text x="410" y="130" fill="#f0abfc" font-size="15.5" font-weight="800" text-anchor="middle" font-family="sans-serif">100% Reflection (i' = i) — No Refracted Ray</text>
+
 </svg>

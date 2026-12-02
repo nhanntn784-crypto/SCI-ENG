@@ -1,27 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#150b2e"/>
-      <stop offset="100%" stop-color="#2b1354"/>
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d1f"/>
     </linearGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#c084fc" stroke-opacity="0.12" stroke-width="1"/>
     </pattern>
+    <marker id="arrY" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fde047"/>
+    </marker>
+    <marker id="arrC" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80"/>
+    </marker>
   </defs>
   <rect width="820" height="380" fill="url(#bg)"/>
   <rect width="820" height="380" fill="url(#grid)"/>
-  <!-- Comic Speed Corner Accent -->
-  <polygon points="0,0 180,0 120,380 0,380" fill="#c084fc" fill-opacity="0.08"/>
-  <polygon points="820,0 660,0 715,380 820,380" fill="#22d3ee" fill-opacity="0.08"/>
-  <!-- Unique Scientific Hero Illustration -->
-  <g transform="translate(410 192) scale(1.16) translate(-410 -185)">
+  <polygon points="0,0 180,0 120,380 0,380" fill="#c084fc" fill-opacity="0.07"/>
+  <polygon points="820,0 660,0 715,380 820,380" fill="#22d3ee" fill-opacity="0.07"/>
   
-      <circle cx="410" cy="185" r="95" fill="none" stroke="#c084fc" stroke-opacity="0.22" stroke-width="3" stroke-dasharray="12,8" transform="rotate(230 410 185)"/>
-      <circle cx="410" cy="185" r="123" fill="none" stroke="#22d3ee" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="6,10" transform="rotate(-230 410 185)"/>
-      
-              <circle cx="395" cy="168" r="56" fill="#22d3ee28" stroke="#c084fc" stroke-width="7"/>
-              <line x1="436" y1="208" x2="495" y2="262" stroke="#f59e0b" stroke-width="14" stroke-linecap="round"/>
-              <text x="395" y="176" fill="#fde047" font-size="26" font-weight="900" text-anchor="middle">G = 25/f</text>
-  
-  </g>
+  <!-- Principal Axis -->
+  <line x1="80" y1="235" x2="755" y2="235" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6,5"/>
+  <!-- Converging Lens (Magnifying Glass) at O=(480,235) -->
+  <path d="M 480 95 Q 508 235 480 345 Q 452 235 480 95 Z" fill="#22d3ee" fill-opacity="0.24" stroke="#22d3ee" stroke-width="3.5"/>
+  <text x="480" y="84" fill="#7dd3fc" font-size="15" font-weight="900" text-anchor="middle">O</text>
+  <!-- Focal points F=(330,235) and F'=(630,235) -->
+  <circle cx="330" cy="235" r="6" fill="#fde047"/>
+  <text x="330" y="260" fill="#fde047" font-size="16" font-weight="900" text-anchor="middle">F</text>
+  <circle cx="630" cy="235" r="6" fill="#fde047"/>
+  <text x="630" y="260" fill="#fde047" font-size="16" font-weight="900" text-anchor="middle">F'</text>
+  <!-- Small Upright Object AB inside F: x=405, y=235 -> 175 -->
+  <line x1="405" y1="235" x2="405" y2="177" stroke="#4ade80" stroke-width="6" marker-end="url(#arrG)"/>
+  <text x="405" y="258" fill="#4ade80" font-size="15" font-weight="900" text-anchor="middle">A</text>
+  <text x="419" y="176" fill="#4ade80" font-size="15" font-weight="900">B</text>
+  <!-- Enlarged Upright DASHED Virtual Image A'B' at x=330, y=235 -> 115 -->
+  <line x1="330" y1="235" x2="330" y2="117" stroke="#fb7185" stroke-width="6" stroke-dasharray="10,7" marker-end="url(#arrR)"/>
+  <text x="308" y="255" fill="#fb7185" font-size="16" font-weight="900">A'</text>
+  <text x="308" y="120" fill="#fb7185" font-size="16" font-weight="900">B'</text>
+  <!-- Ray 1: Parallel B(405,175) -> Lens(480,175) -> through F'(630,235) -> (710,267) -->
+  <line x1="405" y1="175" x2="480" y2="175" stroke="#fde047" stroke-width="3.5"/>
+  <line x1="480" y1="175" x2="705" y2="265" stroke="#38bdf8" stroke-width="3.5" marker-end="url(#arrC)"/>
+  <!-- Dashed backward extension of Ray 1 from Lens(480,175) to B'(330,115) -->
+  <line x1="480" y1="175" x2="330" y2="115" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="7,6"/>
+  <!-- Ray 2: Through O: B(405,175) -> O(480,235) -> (610,339) -->
+  <line x1="405" y1="175" x2="600" y2="331" stroke="#c084fc" stroke-width="3.5"/>
+  <!-- Dashed backward extension of Ray 2 from B(405,175) to B'(330,115) -->
+  <line x1="405" y1="175" x2="330" y2="115" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="7,6"/>
+  <!-- Magnifying Power Badge -->
+  <text x="200" y="92" fill="#fde047" font-size="22" font-weight="900" text-anchor="middle" font-family="monospace">G = 25 / f</text>
+  <text x="200" y="118" fill="#fda4af" font-size="14.5" font-weight="800" text-anchor="middle" font-family="sans-serif">d &lt; f ⇒ Virtual, Upright, Enlarged</text>
+
 </svg>

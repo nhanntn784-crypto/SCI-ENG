@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sci-eng-quest-v78-firebase-live';
+const CACHE_NAME = 'sci-eng-quest-v91-grand-certificate';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
